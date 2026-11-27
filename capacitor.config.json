@@ -1,0 +1,13 @@
+{
+  "appId": "com.haskenqurani.app",
+  "appName": "Hasken Qur'ani",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#fbf9f3",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

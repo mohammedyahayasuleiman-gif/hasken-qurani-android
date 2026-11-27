@@ -1,0 +1,6 @@
+{
+  "name": "Hasken Qur'ani",
+  "description": "Hausa-first mobile learning app for Arabic letters, joining, harakat, Qaida, Tajweed, and verified Quran reading.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
